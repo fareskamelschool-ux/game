@@ -1,0 +1,31 @@
+{
+    "name": "@adventure-game/api",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "esbuild-scripts watch",
+        "build": "esbuild-scripts build",
+        "preview": "node ../../dist/api/index.js",
+        "test": "vitest --run --coverage",
+        "test:watch": "vitest",
+        "test:watch-with-coverage": "vitest --coverage",
+        "test:ui": "vitest --coverage --ui"
+    },
+    "dependencies": {
+        "cors": "2.8.5",
+        "dotenv": "17.2.3",
+        "express": "5.2.1",
+        "mysql2": "3.15.3"
+    },
+    "devDependencies": {
+        "@hboictcloud/esbuild-scripts": "^2.x",
+        "@hboictcloud/esbuild-plugin-typechecks": "^1.x",
+        "@hboictcloud/metadata": "^2.x",
+        "@hboictcloud/typechecks-plugin-interfaces": "^1.x",
+        "@types/cors": "2.8.19",
+        "@types/express": "5.0.6",
+        "@types/supertest": "6.0.3",
+        "esbuild": "0.27.1",
+        "supertest": "7.1.4"
+    }
+}

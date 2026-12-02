@@ -1,0 +1,38 @@
+import { RootComponent } from "./components/RootComponent";
+import { NotFoundComponent } from "./components/NotFoundComponent";
+import { CanvasComponent } from "./components/CanvasComponent";
+import { MubassirComponent } from "./components/mubassirComponent";
+import { MubassirBriefComponent } from "./components/mubassirbriefcomponent";
+import { MubassirLampComponent } from "./components/mubassirlampcomponent";
+import { InhoudBriefComponent } from "./components/inhoudbriefcomponent";
+import { HofartsBriefComponent } from "./components/hofartsbriefcomponent";
+import { PoisenSultanComponent } from "./components/poisensultancomponent";
+import { RoomKadiComponent } from "./components/RoomKadiComponent";
+import { JanissaryBarracksComponent } from "./components/JanissaryBarracksComponent";
+import { SultanCupComponent } from "./components/sultancupcomponent";
+import { SultanTestamentComponent } from "./components/sultantestamentcomponent";
+import { ValideDiaryComponent } from "./components/validediarycomponent";
+import { ValideInsigniaComponent } from "./components/valideinsigniacomponent";
+import { PalaceMapComponent } from "./components/PalaceMapComponent";
+import { InventoryComponent } from "./components/InventoryComponent";
+import "./components/TypewriterTextComponent";
+import "./components/IntroVideoComponent";
+
+// Expose the web components to the browser
+window.customElements.define("game-root", RootComponent);
+window.customElements.define("game-notfound", NotFoundComponent);
+window.customElements.define("game-canvas", CanvasComponent);
+window.customElements.define("mubassir-component", MubassirComponent);
+window.customElements.define("mubassir-brief", MubassirBriefComponent);
+window.customElements.define("mubassir-lamp", MubassirLampComponent);
+window.customElements.define("inhoudbrief-component", InhoudBriefComponent);
+window.customElements.define("hofartsbrief-component", HofartsBriefComponent);
+window.customElements.define("poisensultan-component", PoisenSultanComponent);
+window.customElements.define("room-kadi-component", RoomKadiComponent);
+window.customElements.define("janissary-barracks-component", JanissaryBarracksComponent);
+window.customElements.define("sultan-cup", SultanCupComponent);
+window.customElements.define("sultan-testament", SultanTestamentComponent);
+window.customElements.define("valide-diary", ValideDiaryComponent);
+window.customElements.define("valide-insignia", ValideInsigniaComponent);
+window.customElements.define("palace-map", PalaceMapComponent);
+window.customElements.define("inventory-component", InventoryComponent);
